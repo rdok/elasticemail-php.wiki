@@ -37,18 +37,18 @@ Prints:
 {#56
   +"success": true
   +"data": {#43
-    +"from": "***email***"
-    +"to": "***email***"
-    +"date": "2021-04-08T19:42:51"
-    +"status": 4
-    +"statusname": "Error"
-    +"statuschangedate": "2021-04-08T19:42:51"
-    +"datesent": "0001-01-01T00:00:00"
+    +"from": "___email___"
+    +"to": "___email___"
+    +"date": "2021-04-08T19:43:31"
+    +"status": 5
+    +"statusname": "Sent"
+    +"statuschangedate": "2021-04-08T19:43:31"
+    +"datesent": "2021-04-08T19:43:31"
     +"dateopened": null
     +"dateclicked": null
-    +"errormessage": "Purchase a Private IP to view detailed bounce messages."
-    +"transactionid": "2713d123-4d9d-41ef-c023-37f22a0d6ffa"
-    +"envelopefrom": "***email***"
+    +"errormessage": ""
+    +"transactionid": "2713d12d-759d-01cf-c02d-09fc24036194"
+    +"envelopefrom": "___email___"
   }
 }
 ```
